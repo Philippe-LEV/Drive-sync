@@ -15,15 +15,7 @@ Un client léger et open-source pour synchroniser vos dossiers Linux avec **Goog
 
 ## Installation
 
-*(Complétez cette section avec vos commandes d'installation : paquet `.deb`, AppImage, Flatpak, compilation depuis les sources, etc.)*
-
-```bash
-git clone [URL de votre dépôt GitHub]
-cd drive-sync
-# Ajoutez vos commandes d'installation ici
-```
-
----
+Clique sur le fichier drive-sync_1.2_amd64.deb
 
 ## Configuration Google OAuth
 
