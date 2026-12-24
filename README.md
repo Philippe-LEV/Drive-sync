@@ -6,8 +6,8 @@
 - Jusqu’à 4 comptes Google Drive
 - Fichiers à la demande
 - Synchronisation dans les deux sens des dossiers choisis
-- Suivi des envois et téléchargements
-- Démarrage automatique et icône dans la barre du haut
+- Pourcentage à côté de l’icône, détail dans son menu et notification de fin
+- Lancement automatique en option
 
 ## Installation
 Téléchargez le paquet depuis les [versions publiées](../../releases), puis :
@@ -30,8 +30,11 @@ Données de démonstration.
 ### Choisir les dossiers
 <img src="dossiers.png" alt="Choisir les dossiers" width="420">
 
-### Transferts
-<img src="transferts.png" alt="Transferts" width="420">
+### Configuration
+<img src="configuration.png" alt="Configuration" width="420">
+
+### Progression dans le menu
+<img src="transferts.png" alt="Progression dans le menu" width="420">
 
 ## Licence
 [MIT](LICENSE). Projet indépendant, non affilié à Google. Google Drive est une marque de Google LLC. Inclut rclone (licence MIT).
