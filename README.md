@@ -14,7 +14,7 @@ Téléchargez le paquet depuis les [versions publiées](../../releases), puis :
 ```bash
 sudo apt install ./drive-sync_2.4_amd64.deb
 ```
-Chaque utilisateur crée son propre ID client Google : voir le [mode d’emploi complet](docs/mode-emploi.pdf).
+Chaque utilisateur crée son propre ID client Google : voir le [mode d’emploi complet](mode-emploi.pdf).
 
 > **Attention :** la synchronisation va dans les deux sens. Supprimer un fichier sur le PC le supprime aussi sur Drive.
 
@@ -22,19 +22,19 @@ Chaque utilisateur crée son propre ID client Google : voir le [mode d’emploi 
 Données de démonstration.
 
 ### Un compte
-<img src="docs/images/compte.png" alt="Un compte" width="420">
+<img src="compte.png" alt="Un compte" width="420">
 
 ### Ajouter un compte
-<img src="docs/images/ajout.png" alt="Ajouter un compte" width="420">
+<img src="ajout.png" alt="Ajouter un compte" width="420">
 
 ### Choisir les dossiers
-<img src="docs/images/dossiers.png" alt="Choisir les dossiers" width="420">
+<img src="dossiers.png" alt="Choisir les dossiers" width="420">
 
 ### Transferts
-<img src="docs/images/transferts.png" alt="Transferts" width="420">
+<img src="transferts.png" alt="Transferts" width="420">
 
 ## Licence
 [MIT](LICENSE). Projet indépendant, non affilié à Google. Google Drive est une marque de Google LLC. Inclut rclone (licence MIT).
 
 ---
-<p align="center"><img src="docs/images/logo.png" width="40" alt="Logo"><br>© 2026 Philippe LEVEQUE · Licence MIT</p>
+<p align="center"><img src="logo.png" width="40" alt="Logo"><br>© 2026 Philippe LEVEQUE · Licence MIT</p>
