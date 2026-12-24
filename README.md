@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/images/logo.png" width="128" alt="Logo Drive Sync"></p>
+<p align="center"><img src="logo.png" width="128" alt="Logo Drive Sync"></p>
 <h1 align="center">Drive Sync</h1>
 <p align="center">Google Drive pour Ubuntu : fichiers à la demande et synchronisation de dossiers.</p>
 
