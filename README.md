@@ -1,43 +1,39 @@
-# Drive sync
+<p align="center"><img src="logo.png" alt="Logo Drive Sync" width="120"></p>
+<h1 align="center">Drive Sync</h1>
+<p align="center">Google Drive pour Ubuntu : fichiers à la demande et synchronisation de dossiers.</p>
 
-Un client léger et open-source pour synchroniser vos dossiers Linux avec **Google Drive**.
+## Fonctions
 
----
-
-## Fonctionnalités
-
-* **Synchronisation bidirectionnelle ou unidirectionnelle** entre vos dossiers locaux Linux et Google Drive.
-* **Authentification sécurisée** via le protocole officiel **Google OAuth 2.0**.
-* **Respect total de la vie privée** : traitement 100 % local, aucun serveur intermédiaire, aucune télémétrie.
-* **Intégration Linux native** : léger, conçu pour fonctionner en arrière-plan ou en ligne de commande / interface graphique.
-
----
+- Jusqu’à 4 comptes Google.
+- Accès aux fichiers à la demande, sans tout télécharger.
+- Synchronisation dans les deux sens des dossiers choisis.
+- rclone inclus, avec un bouton de mise à jour.
 
 ## Installation
 
-Clique sur le fichier drive-sync_1.2_amd64.deb
+Ubuntu 64 bits (amd64). Téléchargez [`drive-sync_2_2_amd64.deb`](drive-sync_2_2_amd64.deb), puis, dans le dossier du fichier :
 
-## Configuration Google OAuth
+```bash
+sudo apt install ./drive-sync_2_2_amd64.deb
+```
 
-1. Lancez **Drive sync** et cliquez sur **Se connecter avec Google**.
-2. Autorisez l'accès à votre compte Google Drive dans votre navigateur.
-3. Sélectionnez le dossier local Linux et le dossier Google Drive cible à synchroniser.
+Lancez ensuite **Drive Sync** depuis les applications. Au premier usage, créez votre ID client Google avec le bouton **Créer mon ID client**.
 
----
+## Mode d’emploi
 
-## Confidentialité et Conditions d'utilisation
+Le [mode d’emploi complet (PDF)](mode-emploi-drive-sync.pdf) détaille toutes les étapes.
 
-* [Politique de confidentialité](PRIVACY.md)
-* [Conditions d'utilisation](TERMS.md)
+## À savoir
 
----
+> [!WARNING]
+> La synchronisation va dans les deux sens : supprimer un fichier sur le PC le supprime aussi sur Drive, et inversement.
 
-## Contribuer
+Les Google Docs, Sheets et Slides ne sont pas copiés par la synchronisation. Ne publiez jamais votre fichier `client_secret*.json`.
 
-Les contributions, rapports de bugs et suggestions sont les bienvenus via les *Issues* et *Pull Requests* de ce dépôt GitHub.
+## Désinstallation
 
----
+Utilisez le bouton **Désinstaller Drive Sync** dans l’application, qui supprime aussi les réglages et les accès Google sur ce PC. La commande suivante retire seulement le paquet :
 
-## Licence
-
-Ce projet est distribué sous la licence **MIT** — voir le fichier [LICENSE](LICENSE) pour plus de détails.
+```bash
+sudo apt remove drive-sync
+```
