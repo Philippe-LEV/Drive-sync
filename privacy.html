@@ -3,8 +3,8 @@
 <title>Politique de confidentialité · Drive Sync</title><link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css"></head><body>
 <nav aria-label="Pages"><a href="index.html">Accueil</a><a href="privacy.html" aria-current="page">Confidentialité</a><a href="terms.html">Conditions d’utilisation</a></nav>
 <main class="legal">
-<h1>Politique de confidentialité — Drive sync</h1>
-<p><strong>Dernière mise à jour :</strong> 23 décembre 2026</p>
+<h1>Politique de confidentialité — Drive Sync</h1>
+<p><strong>Dernière mise à jour :</strong> 25 décembre 2026</p>
 <p><strong>Drive sync</strong> est une application logicielle libre et open-source (distribuée sous <strong>licence MIT</strong>) conçue pour synchroniser des fichiers entre un système d'exploitation Linux et Google Drive.</p>
 <p>La présente politique de confidentialité explique comment <strong>Drive sync</strong> traite vos données et protège votre vie privée.</p>
 <hr />
@@ -14,7 +14,6 @@
 <h2>2. Données auxquelles l'application accède</h2>
 <p>Pour permettre la synchronisation de vos fichiers, <strong>Drive sync</strong> utilise le protocole officiel <strong>Google OAuth 2.0</strong> et sollicite uniquement les autorisations nécessaires à son fonctionnement :</p>
 <ul>
-<li><strong>Informations de profil de base :</strong> Votre adresse e-mail Google, utilisée uniquement pour afficher et identifier le compte connecté dans l'interface de l'application.</li>
 <li><strong>Accès aux fichiers Google Drive :</strong> L'autorisation de lire, télécharger, téléverser, modifier et supprimer les fichiers et dossiers situés dans votre espace Google Drive afin d'exécuter les tâches de synchronisation que vous configurez.</li>
 </ul>
 <hr />
@@ -34,7 +33,9 @@
 <h2>4. Stockage local et sécurité</h2>
 <ul>
 <li><strong>Architecture 100 % locale :</strong> <strong>Drive sync</strong> s'exécute directement sur votre ordinateur Linux. Vos fichiers transitent uniquement entre votre système local et les serveurs de Google via des connexions chiffrées (HTTPS / TLS), sans passer par aucun serveur intermédiaire.</li>
-<li><strong>Stockage des jetons OAuth :</strong> Les jetons d'accès et de rafraîchissement fournis par Google sont enregistrés exclusivement en local sur votre machine (via le gestionnaire de secrets du système ou dans le répertoire de configuration local de l'utilisateur).</li>
+<li><strong>Stockage des jetons OAuth :</strong> Les jetons d'accès et de rafraîchissement fournis par Google sont enregistrés exclusivement en local sur votre machine (dans le fichier de configuration de rclone, dans le répertoire personnel de l'utilisateur, lisible par lui seul). Si vous acceptez de mémoriser l'ID client Google, il est enregistré dans les réglages locaux de l'application.</li>
+<li><strong>Cache et copies locales :</strong> Les fichiers ouverts à la demande sont conservés temporairement dans un cache local (les fichiers pas encore envoyés y restent jusqu'à leur envoi). Les dossiers synchronisés sont copiés sur votre disque.</li>
+<li><strong>Mises à jour :</strong> La mise à jour de Drive Sync lit un fichier de votre dossier Téléchargements. La mise à jour de rclone, lancée à votre demande, contacte les serveurs de rclone.</li>
 <li><strong>Journaux (Logs) :</strong> Les éventuels journaux d'activité ou d'erreurs générés par l'application restent strictement stockés en local sur votre disque dur et ne sont jamais envoyés automatiquement à distance.</li>
 </ul>
 <hr />
@@ -42,7 +43,7 @@
 <p>Vous gardez un contrôle total sur vos données à tout moment :</p>
 <ul>
 <li><strong>Révocation de l'accès :</strong> Vous pouvez retirer l'autorisation accordée à <strong>Drive sync</strong> à tout moment depuis les paramètres de votre compte Google (<em>Compte Google &gt; Sécurité &gt; Vos connexions à des applications et services tiers</em>).</li>
-<li><strong>Suppression locale :</strong> La suppression des fichiers de configuration locaux de l'application (ou sa désinstallation) efface immédiatement et définitivement les jetons d'authentification et préférences enregistrés sur votre ordinateur.</li>
+<li><strong>Suppression locale :</strong> Le bouton « Désinstaller Drive Sync » de l'application efface les jetons d'authentification, les préférences et le cache. Vos dossiers GoogleDrive sont conservés. Une désinstallation par le gestionnaire de paquets ne supprime pas ces données personnelles.</li>
 </ul>
 <hr />
 <h2>6. Logiciel fourni « en l'état » (Licence MIT)</h2>
@@ -56,5 +57,5 @@
 </ul>
 </main>
 <footer><nav aria-label="Pages"><a href="index.html">Accueil</a><a href="privacy.html" aria-current="page">Confidentialité</a><a href="terms.html">Conditions d’utilisation</a></nav>
-<img src="logo.png" width="40" alt="Logo"><p>© 2026 Philippe LEVEQUE · Licence MIT</p><p><small>Projet indépendant, non affilié à Google. Google Drive est une marque de Google LLC. Inclut rclone (licence MIT).</small></p></footer>
+<img src="logo.png" width="40" alt="Logo"><p>© 2026 Philippe LEVEQUE · Licence MIT · Créé avec l’aide de Claude AI</p><p><small>Projet indépendant, non affilié à Google. Google Drive est une marque de Google LLC. Inclut rclone (licence MIT).</small></p></footer>
 <script>if(location.hostname.endsWith('.github.io')){const u=location.hostname.split('.')[0],r=location.pathname.split('/')[1],e=document.getElementById('repo');if(e&&r&&!r.endsWith('.html')){const a=document.createElement('a');a.href=a.textContent=`https://github.com/${u}/${r}`;e.replaceChildren(a)}}</script></body></html>
