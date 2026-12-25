@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Politique de confidentialité · Drive Sync</title><link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css"></head><body>
+<nav aria-label="Pages"><a href="index.html">Accueil</a><a href="privacy.html" aria-current="page">Confidentialité</a><a href="terms.html">Conditions d’utilisation</a></nav>
+<main class="legal">
+<h1>Politique de confidentialité — Drive sync</h1>
+<p><strong>Dernière mise à jour :</strong> 23 décembre 2026</p>
+<p><strong>Drive sync</strong> est une application logicielle libre et open-source (distribuée sous <strong>licence MIT</strong>) conçue pour synchroniser des fichiers entre un système d'exploitation Linux et Google Drive.</p>
+<p>La présente politique de confidentialité explique comment <strong>Drive sync</strong> traite vos données et protège votre vie privée.</p>
+<hr />
+<h2>1. Nature Open-Source et transparence</h2>
+<p>Le code source de <strong>Drive sync</strong> est publiquement accessible et auditable sur notre dépôt GitHub. Toute personne peut inspecter le fonctionnement exact de l'application et vérifier qu'aucune collecte cachée de données n'est effectuée.</p>
+<hr />
+<h2>2. Données auxquelles l'application accède</h2>
+<p>Pour permettre la synchronisation de vos fichiers, <strong>Drive sync</strong> utilise le protocole officiel <strong>Google OAuth 2.0</strong> et sollicite uniquement les autorisations nécessaires à son fonctionnement :</p>
+<ul>
+<li><strong>Informations de profil de base :</strong> Votre adresse e-mail Google, utilisée uniquement pour afficher et identifier le compte connecté dans l'interface de l'application.</li>
+<li><strong>Accès aux fichiers Google Drive :</strong> L'autorisation de lire, télécharger, téléverser, modifier et supprimer les fichiers et dossiers situés dans votre espace Google Drive afin d'exécuter les tâches de synchronisation que vous configurez.</li>
+</ul>
+<hr />
+<h2>3. Utilisation des données (Engagement « Limited Use » de Google)</h2>
+<p>Les informations et fichiers accessibles via les API Google sont utilisés <strong>exclusivement</strong> pour exécuter la synchronisation locale demandée par l'utilisateur :</p>
+<ul>
+<li>Comparaison des métadonnées (dates de modification, tailles, sommes de contrôle) pour détecter les ajouts, modifications ou suppressions.</li>
+<li>Transfert des fichiers entre votre machine Linux et votre compte Google Drive.</li>
+</ul>
+<p><strong>Engagements stricts :</strong></p>
+<ul>
+<li><strong>Aucune collecte externe :</strong> L'auteur et les contributeurs du projet ne collectent, ne reçoivent et ne consultent jamais vos fichiers, vos identifiants ou vos données personnelles.</li>
+<li><strong>Aucun partage ni revente :</strong> Vos données ne sont jamais vendues, louées ou transmises à des tiers, des régies publicitaires ou des outils d'analyse.</li>
+<li><strong>Conformité Google :</strong> L'utilisation et le transfert par <strong>Drive sync</strong> des informations reçues des API Google respectent la <em>Politique relative aux données utilisateur des services API Google</em> (<em>Google API Services User Data Policy</em>), y compris les exigences d'utilisation limitée (<em>Limited Use</em>).</li>
+</ul>
+<hr />
+<h2>4. Stockage local et sécurité</h2>
+<ul>
+<li><strong>Architecture 100 % locale :</strong> <strong>Drive sync</strong> s'exécute directement sur votre ordinateur Linux. Vos fichiers transitent uniquement entre votre système local et les serveurs de Google via des connexions chiffrées (HTTPS / TLS), sans passer par aucun serveur intermédiaire.</li>
+<li><strong>Stockage des jetons OAuth :</strong> Les jetons d'accès et de rafraîchissement fournis par Google sont enregistrés exclusivement en local sur votre machine (via le gestionnaire de secrets du système ou dans le répertoire de configuration local de l'utilisateur).</li>
+<li><strong>Journaux (Logs) :</strong> Les éventuels journaux d'activité ou d'erreurs générés par l'application restent strictement stockés en local sur votre disque dur et ne sont jamais envoyés automatiquement à distance.</li>
+</ul>
+<hr />
+<h2>5. Contrôle, révocation et suppression des données</h2>
+<p>Vous gardez un contrôle total sur vos données à tout moment :</p>
+<ul>
+<li><strong>Révocation de l'accès :</strong> Vous pouvez retirer l'autorisation accordée à <strong>Drive sync</strong> à tout moment depuis les paramètres de votre compte Google (<em>Compte Google &gt; Sécurité &gt; Vos connexions à des applications et services tiers</em>).</li>
+<li><strong>Suppression locale :</strong> La suppression des fichiers de configuration locaux de l'application (ou sa désinstallation) efface immédiatement et définitivement les jetons d'authentification et préférences enregistrés sur votre ordinateur.</li>
+</ul>
+<hr />
+<h2>6. Logiciel fourni « en l'état » (Licence MIT)</h2>
+<p>Conformément aux termes de la <strong>licence MIT</strong>, le logiciel <strong>Drive sync</strong> est fourni « en l'état », sans garantie d'aucune sorte. Si vous compilez ou utilisez une version modifiée du code source par un tiers, veuillez vérifier que les identifiants OAuth utilisés proviennent d'une source de confiance.</p>
+<hr />
+<h2>7. Contact et dépôt officiel</h2>
+<p>Pour toute question relative à la confidentialité, pour signaler une faille de sécurité ou pour consulter le code source :</p>
+<ul>
+<li><strong>Dépôt GitHub :</strong> <span id="repo">[URL de votre dépôt GitHub]</span></li>
+<li><strong>Contact mainteneur :</strong> [Votre adresse e-mail]</li>
+</ul>
+</main>
+<footer><nav aria-label="Pages"><a href="index.html">Accueil</a><a href="privacy.html" aria-current="page">Confidentialité</a><a href="terms.html">Conditions d’utilisation</a></nav>
+<img src="logo.png" width="40" alt="Logo"><p>© 2026 Philippe LEVEQUE · Licence MIT</p><p><small>Projet indépendant, non affilié à Google. Google Drive est une marque de Google LLC. Inclut rclone (licence MIT).</small></p></footer>
+<script>if(location.hostname.endsWith('.github.io')){const u=location.hostname.split('.')[0],r=location.pathname.split('/')[1],e=document.getElementById('repo');if(e&&r&&!r.endsWith('.html')){const a=document.createElement('a');a.href=a.textContent=`https://github.com/${u}/${r}`;e.replaceChildren(a)}}</script></body></html>
