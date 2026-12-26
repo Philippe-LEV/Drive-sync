@@ -4,7 +4,7 @@
 <nav aria-label="Pages"><a href="index.html">Accueil</a><a href="privacy.html" aria-current="page">Confidentialité</a><a href="terms.html">Conditions d’utilisation</a></nav>
 <main class="legal">
 <h1>Politique de confidentialité — Drive Sync</h1>
-<p><strong>Dernière mise à jour :</strong> 25 décembre 2026</p>
+<p><strong>Dernière mise à jour :</strong> 26 décembre 2026</p>
 <p><strong>Drive sync</strong> est une application logicielle libre et open-source (distribuée sous <strong>licence MIT</strong>) conçue pour synchroniser des fichiers entre un système d'exploitation Linux et Google Drive.</p>
 <p>La présente politique de confidentialité explique comment <strong>Drive sync</strong> traite vos données et protège votre vie privée.</p>
 <hr />
@@ -35,7 +35,7 @@
 <li><strong>Architecture 100 % locale :</strong> <strong>Drive sync</strong> s'exécute directement sur votre ordinateur Linux. Vos fichiers transitent uniquement entre votre système local et les serveurs de Google via des connexions chiffrées (HTTPS / TLS), sans passer par aucun serveur intermédiaire.</li>
 <li><strong>Stockage des jetons OAuth :</strong> Les jetons d'accès et de rafraîchissement fournis par Google sont enregistrés exclusivement en local sur votre machine (dans le fichier de configuration de rclone, dans le répertoire personnel de l'utilisateur, lisible par lui seul). Si vous acceptez de mémoriser l'ID client Google, il est enregistré dans les réglages locaux de l'application.</li>
 <li><strong>Cache et copies locales :</strong> Les fichiers ouverts à la demande sont conservés temporairement dans un cache local (les fichiers pas encore envoyés y restent jusqu'à leur envoi). Les dossiers synchronisés sont copiés sur votre disque.</li>
-<li><strong>Mises à jour :</strong> La mise à jour de Drive Sync lit un fichier de votre dossier Téléchargements. La mise à jour de rclone, lancée à votre demande, contacte les serveurs de rclone.</li>
+<li><strong>Mises à jour :</strong> Au lancement (option désactivable) ou à votre demande, Drive Sync contacte GitHub pour rechercher une nouvelle version, et la télécharge si vous l'acceptez. GitHub reçoit alors votre adresse IP. Aucune donnée de votre Drive n'est envoyée. La mise à jour de rclone, lancée à votre demande, contacte les serveurs de rclone.</li>
 <li><strong>Journaux (Logs) :</strong> Les éventuels journaux d'activité ou d'erreurs générés par l'application restent strictement stockés en local sur votre disque dur et ne sont jamais envoyés automatiquement à distance.</li>
 </ul>
 <hr />
@@ -52,8 +52,8 @@
 <h2>7. Contact et dépôt officiel</h2>
 <p>Pour toute question relative à la confidentialité, pour signaler une faille de sécurité ou pour consulter le code source :</p>
 <ul>
-<li><strong>Dépôt GitHub :</strong> <span id="repo">[https://github.com/Philippe-LEV/Linux-Facile]</span></li>
-<li><strong>Contact mainteneur :</strong> [freeman59@gmail.com]</li>
+<li><strong>Dépôt GitHub :</strong> <span id="repo"><a href="https://github.com/Philippe-LEV/Drive-sync">https://github.com/Philippe-LEV/Drive-sync</a></span></li>
+<li><strong>Contact mainteneur :</strong> <a href="mailto:freeman59@gmail.com">freeman59@gmail.com</a></li>
 </ul>
 </main>
 <footer><nav aria-label="Pages"><a href="index.html">Accueil</a><a href="privacy.html" aria-current="page">Confidentialité</a><a href="terms.html">Conditions d’utilisation</a></nav>
